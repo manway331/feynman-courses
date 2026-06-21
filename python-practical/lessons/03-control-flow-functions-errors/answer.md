@@ -11,5 +11,6 @@
 ```
 
 Verification:
+- run the notebook cell that writes `exercise.py`
 - `python exercise.py`
 - confirm invalid entries are skipped

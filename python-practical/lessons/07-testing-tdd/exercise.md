@@ -1,6 +1,6 @@
 # Testing Basics and TDD
 
-Complete the starter code using TDD.
+Open `exercise.ipynb` and complete the starter cells using TDD.
 
 Requirements:
 1. `test_slugify.py` should describe the behavior first.

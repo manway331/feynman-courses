@@ -6,5 +6,6 @@ return f"{label} done"
 ```
 
 Verification:
+- run the notebook cell that writes `exercise.py`
 - `python exercise.py`
 - confirm both async results are printed

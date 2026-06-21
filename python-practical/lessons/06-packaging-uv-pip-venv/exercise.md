@@ -1,6 +1,6 @@
 # Packaging with `uv`, `pip`, and `venv`
 
-Complete `exercise.py` so it prints a tiny report using a third-party formatting library.
+Open `exercise.ipynb` and complete the starter cell so it prints a tiny report using a third-party formatting library.
 
 Requirements:
 1. Install the dependency with `uv add rich`.

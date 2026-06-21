@@ -1,6 +1,6 @@
 # Core Syntax and Data Types
 
-Complete `exercise.py` so it analyzes a list of numbers and prints the result.
+Open `exercise.ipynb` and complete the starter cell so it analyzes a list of numbers and prints the result.
 
 Requirements:
 1. Return a dictionary with `count`, `min`, `max`, and `average`.

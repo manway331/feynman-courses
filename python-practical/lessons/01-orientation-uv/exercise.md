@@ -1,6 +1,6 @@
 # Orientation and `uv`
 
-Complete `exercise.py` so it reads a name from the command line and prints a greeting.
+Open `exercise.ipynb` and complete the starter cell so it reads a name from the command line and prints a greeting.
 
 Requirements:
 1. If a name is passed, greet that name.

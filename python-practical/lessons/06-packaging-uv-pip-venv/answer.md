@@ -7,6 +7,7 @@ def render_report(name: str) -> str:
 ```
 
 Verification:
+- run the notebook cell that writes `exercise.py`
 - `uv add rich`
 - `uv run python exercise.py`
 - confirm the report is printed through `rich`

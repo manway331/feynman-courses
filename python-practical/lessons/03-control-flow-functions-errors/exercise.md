@@ -1,6 +1,6 @@
 # Control Flow, Functions, and Errors
 
-Complete `exercise.py` so it normalizes a list of names and skips invalid entries.
+Open `exercise.ipynb` and complete the starter cell so it normalizes a list of names and skips invalid entries.
 
 Requirements:
 1. `normalize_name(name)` strips whitespace and lowercases the string.

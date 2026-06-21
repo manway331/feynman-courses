@@ -1,6 +1,6 @@
 # Modules, Imports, and Project Layout
 
-Complete the two files so the formatting logic stays in a module and the script still runs directly.
+Open `exercise.ipynb` and complete the two starter cells so the formatting logic stays in a module and the script still runs directly.
 
 Requirements:
 1. `formatter.py` should define `format_name(name)`.

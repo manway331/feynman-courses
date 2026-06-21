@@ -1,6 +1,6 @@
 # Stdio, Files, and CLI Scripts
 
-Complete `exercise.py` so it reads text from standard input or a file.
+Open `exercise.ipynb` and complete the starter cell so it reads text from standard input or a file.
 
 Requirements:
 1. If no filename is passed, read from `stdin`.

@@ -1,6 +1,6 @@
 # Capstone
 
-Complete the capstone starter so it becomes a small text-processing CLI.
+Open `exercise.ipynb` and complete the capstone starter so it becomes a small text-processing CLI.
 
 Requirements:
 1. Read from stdin or a filename.

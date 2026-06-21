@@ -7,6 +7,7 @@ def transform_line(line: str) -> str:
 ```
 
 Verification:
+- run the notebook cell that writes `exercise.py`
 - `python exercise.py`
 - `python exercise.py input.txt`
 - confirm the lines are uppercased in both cases

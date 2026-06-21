@@ -9,5 +9,6 @@ def slugify(text: str) -> str:
 ```
 
 Verification:
+- run the notebook cells that write `slugify.py` and `test_slugify.py`
 - `pytest`
 - both tests should pass

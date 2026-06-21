@@ -8,5 +8,6 @@ One valid result for `[3, 7, 10]` is:
 ```
 
 Verification:
+- run the notebook cell that writes `exercise.py`
 - `python exercise.py`
 - confirm the printed dictionary matches the expected values

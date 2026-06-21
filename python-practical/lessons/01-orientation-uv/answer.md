@@ -9,5 +9,6 @@ def build_greeting(name: str) -> str:
 ```
 
 Verification:
+- run the notebook cell that writes `exercise.py`
 - `uv run python exercise.py Ada`
 - `uv run python exercise.py`

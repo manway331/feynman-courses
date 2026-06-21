@@ -1,6 +1,6 @@
 # Async and Await
 
-Complete `exercise.py` so it runs two async tasks together.
+Open `exercise.ipynb` and complete the starter cell so it runs two async tasks together.
 
 Requirements:
 1. Each task should wait for a different amount of time.
