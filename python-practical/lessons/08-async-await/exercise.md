@@ -1,4 +1,8 @@
 # Async and Await
 
-Write two async functions that each wait for a different amount of time and return a string. Run them together and print both results.
+Complete `exercise.py` so it runs two async tasks together.
 
+Requirements:
+1. Each task should wait for a different amount of time.
+2. Each task should return a string.
+3. Use `asyncio.gather()` or equivalent scheduling.

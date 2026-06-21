@@ -1,9 +1,12 @@
 # Stdio, Files, and CLI Scripts
 
-The solution should:
-- use `sys.stdin` when no filename is provided
-- use `open(..., encoding="utf-8")` for file input
-- print transformed lines with `print()`
+The transformation should be a small pure function:
+```python
+def transform_line(line: str) -> str:
+    return line.upper()
+```
 
-The CLI should not mix parsing logic with transformation logic.
-
+Verification:
+- `python exercise.py`
+- `python exercise.py input.txt`
+- confirm the lines are uppercased in both cases

@@ -1,6 +1,15 @@
 # Control Flow, Functions, and Errors
 
-The function should call `strip()` and `lower()`, then check whether the cleaned string is empty.
+`normalize_name` should:
+- call `strip()`
+- call `lower()`
+- raise `ValueError` if the cleaned string is empty
 
-The loop should use `try` and `except ValueError` to skip bad input cleanly.
+`normalize_names` should return:
+```python
+["ada", "grace", "linus"]
+```
 
+Verification:
+- `python exercise.py`
+- confirm invalid entries are skipped

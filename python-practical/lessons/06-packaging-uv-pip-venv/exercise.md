@@ -1,7 +1,8 @@
 # Packaging with `uv`, `pip`, and `venv`
 
-Start a small project that depends on one third-party package. Record:
-1. how you would create the environment
-2. how you would add the dependency
-3. how you would run the project after syncing
+Complete `exercise.py` so it prints a tiny report using a third-party formatting library.
 
+Requirements:
+1. Install the dependency with `uv add rich`.
+2. Keep the code runnable with `uv run python exercise.py`.
+3. Print the report through `rich`.

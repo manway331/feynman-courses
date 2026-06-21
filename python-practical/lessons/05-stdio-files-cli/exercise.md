@@ -1,6 +1,8 @@
 # Stdio, Files, and CLI Scripts
 
-Write a script that reads lines from standard input, converts them to uppercase, and prints them to standard output.
+Complete `exercise.py` so it reads text from standard input or a file.
 
-Extend it so it can also accept a filename argument and read from that file instead.
-
+Requirements:
+1. If no filename is passed, read from `stdin`.
+2. If a filename is passed, read from that file.
+3. Convert each line to uppercase before printing it.

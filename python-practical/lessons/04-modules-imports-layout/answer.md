@@ -1,6 +1,7 @@
 # Modules, Imports, and Project Layout
 
-The reusable formatting function belongs in a module file, and the executable script should import it and call `main()` under the `__name__` guard.
+The formatting function should live in `formatter.py`, and `app.py` should import it and run `main()` under the `__name__` guard.
 
-Correct answers keep importable code separate from top-level execution code.
-
+Verification:
+- `python app.py`
+- confirm the script prints the formatted name without import errors

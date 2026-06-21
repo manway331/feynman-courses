@@ -1,9 +1,8 @@
 # Control Flow, Functions, and Errors
 
-Write a function `normalize_name(name)` that:
-- strips whitespace
-- converts the name to lowercase
-- raises `ValueError` if the result is empty
+Complete `exercise.py` so it normalizes a list of names and skips invalid entries.
 
-Add a short loop that normalizes a list of names and skips invalid entries.
-
+Requirements:
+1. `normalize_name(name)` strips whitespace and lowercases the string.
+2. Raise `ValueError` if the cleaned name is empty.
+3. `normalize_names(names)` should return only the valid normalized names.

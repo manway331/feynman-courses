@@ -1,9 +1,8 @@
 # Testing Basics and TDD
 
-Write tests first for a function `slugify(text)` that:
-- trims whitespace
-- converts to lowercase
-- replaces spaces with hyphens
+Complete the starter code using TDD.
 
-Then implement the function and refactor once the tests pass.
-
+Requirements:
+1. `test_slugify.py` should describe the behavior first.
+2. `slugify.py` should make the tests pass.
+3. The function should trim whitespace, lowercase text, and replace spaces with hyphens.

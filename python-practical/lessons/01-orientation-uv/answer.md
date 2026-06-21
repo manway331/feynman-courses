@@ -1,9 +1,13 @@
 # Orientation and `uv`
 
-The expected workflow is a short sequence like:
-- `uv init`
-- `uv run python main.py`
-- `uv add requests` or another package when needed
+The finished script should print a greeting based on the first command-line argument, or `World` if no argument is provided.
 
-A correct answer explains that the project should stay isolated and that commands should be run through the project environment.
+One valid implementation is:
+```python
+def build_greeting(name: str) -> str:
+    return f"Hello, {name}!"
+```
 
+Verification:
+- `uv run python exercise.py Ada`
+- `uv run python exercise.py`

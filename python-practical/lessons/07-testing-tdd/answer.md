@@ -1,9 +1,13 @@
 # Testing Basics and TDD
 
-The test set should cover:
-- leading and trailing whitespace
-- uppercase input
-- multi-word input
+The function should pass the tests in `test_slugify.py`.
 
-The implementation can use `strip()`, `lower()`, and `replace(" ", "-")`.
+One valid implementation is:
+```python
+def slugify(text: str) -> str:
+    return text.strip().lower().replace(" ", "-")
+```
 
+Verification:
+- `pytest`
+- both tests should pass

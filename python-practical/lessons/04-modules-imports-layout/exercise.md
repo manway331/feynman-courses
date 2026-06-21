@@ -1,8 +1,8 @@
 # Modules, Imports, and Project Layout
 
-Split a small greeting script into two files:
-- one module that formats a name
-- one script that calls `main()`
+Complete the two files so the formatting logic stays in a module and the script still runs directly.
 
-The script should still run directly from the command line.
-
+Requirements:
+1. `formatter.py` should define `format_name(name)`.
+2. `app.py` should import `format_name`.
+3. `app.py` should call `main()` only under the `__name__ == "__main__"` guard.

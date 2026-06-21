@@ -1,10 +1,14 @@
 # Capstone
 
-A solid answer should include:
-- a small pure function for transformation
-- a thin CLI wrapper around input and output
-- tests for the pure function
-- package structure that keeps the CLI separate from core logic
+The capstone should keep text normalization in a pure function.
 
-If the learner can explain the boundary between testable logic and IO, they have succeeded.
+One valid implementation is:
+```python
+def normalize_text(text: str) -> str:
+    return " ".join(text.split()).lower()
+```
 
+Verification:
+- `python exercise.py`
+- `python exercise.py input.txt`
+- confirm the normalized output is the same regardless of input source

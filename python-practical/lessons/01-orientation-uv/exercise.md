@@ -1,7 +1,8 @@
 # Orientation and `uv`
 
-Create a new `uv` project for a script that prints a greeting. Write down the commands you would use to:
-1. create the project
-2. run the script
-3. add a dependency later
+Complete `exercise.py` so it reads a name from the command line and prints a greeting.
 
+Requirements:
+1. If a name is passed, greet that name.
+2. If no name is passed, greet `World`.
+3. Keep the script runnable with `uv run python exercise.py`.

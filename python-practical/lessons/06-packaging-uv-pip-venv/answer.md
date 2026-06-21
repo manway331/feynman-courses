@@ -1,9 +1,12 @@
 # Packaging with `uv`, `pip`, and `venv`
 
-The expected answer should mention:
-- a project environment created by `uv`
-- dependency declaration through `uv add`
-- repeatable execution through `uv run`
+The report can be any short formatted string, for example:
+```python
+def render_report(name: str) -> str:
+    return f"Project ready for {name}"
+```
 
-The student should also be able to explain what `venv` and `pip` do underneath the workflow.
-
+Verification:
+- `uv add rich`
+- `uv run python exercise.py`
+- confirm the report is printed through `rich`

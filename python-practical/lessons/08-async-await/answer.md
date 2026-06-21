@@ -1,9 +1,10 @@
 # Async and Await
 
-The solution should:
-- define both functions with `async def`
-- use `asyncio.gather()` or equivalent task scheduling
-- call `asyncio.run()` from synchronous entry-point code
+Each task should return a string such as:
+```python
+return f"{label} done"
+```
 
-The answer should explain that async concurrency is about overlap, not automatic parallel CPU speedup.
-
+Verification:
+- `python exercise.py`
+- confirm both async results are printed

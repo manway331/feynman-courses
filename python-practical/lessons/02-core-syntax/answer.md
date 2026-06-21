@@ -1,12 +1,12 @@
 # Core Syntax and Data Types
 
-A correct solution should:
-- use `len`, `min`, `max`, and `sum`
-- return a dictionary
-- round the average with `round(value, 2)`
+The function should compute the basic statistics from the list.
 
-Example result:
+One valid result for `[3, 7, 10]` is:
 ```python
 {"count": 3, "min": 3, "max": 10, "average": 6.67}
 ```
 
+Verification:
+- `python exercise.py`
+- confirm the printed dictionary matches the expected values
